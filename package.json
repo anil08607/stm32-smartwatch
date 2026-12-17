@@ -36,7 +36,7 @@
 		"export:release": "bun scripts/export-release.mjs",
 		"seal:review": "bun scripts/seal-review.mjs",
 		"check:viewer": "bun scripts/check-viewer.mjs",
-		"build:site": "tsci build --disable-parts-engine --site --pcb-svgs --schematic-svgs",
+		"build:site": "tsci build --disable-parts-engine --site --use-cdn-javascript --pcb-svgs --schematic-svgs",
 		"check:build": "bun scripts/check-public-build.mjs",
 		"check:mechanical": "bun scripts/check-mechanical.mjs"
 	},

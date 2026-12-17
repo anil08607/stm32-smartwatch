@@ -1,5 +1,6 @@
 {
-  "command": "tsci build --disable-parts-engine",
+  "command": "bun run build:site",
+  "html_sha256": "a2542db9a1889c230cdc7be39160b072004fc42b3c3d598259d37acda3d3f529",
   "entries": [
     {
       "file": "index.circuit.tsx",

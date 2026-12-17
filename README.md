@@ -25,7 +25,11 @@ Use Bun 1.3.14 and run `bun install --frozen-lockfile`. The lockfile pins tscirc
 3. Run `bun run check:manifest` to compare the committed review files, board, circuit, inventory and readiness record against their hashes. CI runs this after checking the native evidence.
 4. Run `bun run check:stock` for fresh JLCPCB inventory and `bun run check:order` to assess purchasing and qualification. The order check writes a new readiness record and fails while any gate remains open. Regenerate the review package after refreshing these records.
 
-The hosted build uses `bun run build:site` and only the four public entrypoints. Its optional parts engine is off because footprints and exact MPNs are committed and audited separately; inventory is checked by `check:stock`. No DRC or warning-ignore flags are used. Connector pin-1 display annotations cannot invalidate routing; changes to pads, positions, nets or copper still do.
+The hosted build uses `bun run build:site` for the four public entrypoints. RunFrame loads from the official tscircuit CDN so the release host does not need to transfer a large standalone JavaScript bundle. Building the site needs npm registry access. Viewing it needs access to the CDN.
+
+Run `bun run check:build` to exercise that same command and validate the viewer links, PCB and schematic SVGs, four 3D thumbnails, routing and assembly models. After a push, check both GitHub Actions `verify` and the separate `tscircuit/build` status on the same commit.
+
+The optional parts engine is off because footprints and exact MPNs are committed and audited separately. Inventory is checked by `check:stock`. All DRC and warning checks remain enabled. Connector pin-1 display annotations can change without invalidating routing. Changes to pads, positions, nets or copper invalidate it.
 
 Source/geometry edits invalidate the routed artifact and release evidence. Follow `routing/README.md`; never bypass the fingerprint or regenerate only the screenshots. Manufacturing outputs come from the reviewed native board, not from an unrouted viewer export.
 

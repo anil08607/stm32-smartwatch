@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-12-17T01:56:47.881Z",
+  "reviewed_at": "2026-12-17T02:27:56.340Z",
   "status": "native_checks_passed_physical_qualification_pending",
   "files": {
     ".github/workflows/check.yml": "224e14db32249c903789a3936fa63008f530ef9bd952a61073aff454a7b6c974",
@@ -179,7 +179,7 @@
     "mechanical/parts/strap-keeper.glb": "63502bdd56510a48e178f070c67882b91cf8467897b3b207f76e4448760a4f1d",
     "mechanical/viewer-entry.js": "703a3e763d73cabe0c6b51099963e8454ffd42eeb3cf2e97319f1fe41775268e",
     "mechanical/viewer.js": "ac22fe8cf40b0f365f25d423661f59708fef16156cbcf05b42db138e280cc053",
-    "package.json": "4ce36790838d876b57e65cf053a2c58bb51f9f7c0c6aba9a172a6d78a65c79d4",
+    "package.json": "4d4109ec808f34af86e94faba24e60c3ff2d590d4d38cb512cb0f01dd1c52961",
     "pcb.circuit.tsx": "af6fddd94f63f1dd4f04ac4bfb2f4f7ab8c1fa595d4460f6dc1d67416dd40460",
     "routing/finalize-native.py": "0c31e3c32dc6cb173586ac5fae229bd2aa98de470206349acbd092ba2c408d32",
     "routing/native-copper.json": "f0d6d3708322e1b5303fb62d2d858f70366408f9205baebd016174d41b5c828f",
@@ -206,7 +206,7 @@
     "scripts/check-native.mjs": "4230bf5deacaaeaea49a8fb2a00e951ecf77af5ad699ad657ef80729dd75e2c1",
     "scripts/check-netlist.py": "1807c4bf35a4623bf9561ca79520333804b94670cdb44881b20e4f8071abbb6d",
     "scripts/check-order.mjs": "1485a9b286c93dcf8cb3830c3e98fd4f966ab5891c579eedcaeda7a1e207d11d",
-    "scripts/check-public-build.mjs": "89275feeb46b0cddf645229915c1026cad6b5e94cc0d24ba6e94c0f2a39f486d",
+    "scripts/check-public-build.mjs": "6e409cea5410a0655afb4dc2ec92d7f64fc09d49542a04265b04bca859555faf",
     "scripts/check-replay.py": "3d6ccc745679454784420e88dc6ac6dd25602c6514b983d7ea276e0d8116c3ab",
     "scripts/check-routing.mjs": "d985da97facf38e65fc69568dc56b929d82ed4a51b20f9c3702c020b4dc5e693",
     "scripts/check-schematic-style.mjs": "9bea3cfc877354d3d9d1fbe98894afa3ea7941fd68cfacb68a4978a86b347651",
