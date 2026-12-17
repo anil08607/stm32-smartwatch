@@ -1,11 +1,21 @@
 {
-  "checked_at": "2026-10-15T14:11:32.667Z",
+  "checked_at": "2026-12-17T01:55:22.546Z",
   "kicad_version": "10.0.5",
   "board_sha256": "7ea4facb653940202828cb2c26b2c74746fcfb09c3a3290ce7205b87da72f143",
   "project_sha256": "2bc1f720cc8f0cec47c5865509529ee5cfa9823542318fe03defb70c2d477956",
-  "drc_sha256": "6056a6cdad79d1e5bfc83a5e47369557bc4dcadaa9813d72725c5348531d8de4",
-  "erc_sha256": "f391b420ee4a997ca9ae3be7ef8ad2af46f18c46a551971ca98392507ffb0fe9",
-  "netlist_sha256": "550da3c1e6be1c18836240d1b4ba441c882f090dab57673f200a8996ab1f0c65",
+  "sheets": {
+    "controller.kicad_sch": "585ecd349753a61afb6a71aa1ef14c5fca525db86939fd0876a23b7d6b9fde1f",
+    "display.kicad_sch": "6385dfd647e89f07db2211436ba55fa193362d3e91b9a33d084c718457522970",
+    "interface.kicad_sch": "4254e34ebcf2268f9a75a236393737d407159161edd345793456cb56e5e21f47",
+    "radio_clock.kicad_sch": "496d33b602b36e184a165eb7396758d2f6e0f44900837a76a947876dd8e3e873",
+    "sensors.kicad_sch": "c2c0b32eac2f43fc87a18db57a7fed8fb87ba7a65049ae588bfb866b46d879ce",
+    "smartwatch-nrf52810.kicad_sch": "544cc19b4796f614c9b8910db33883cb117f56f753de755563316f058e792518",
+    "system_power.kicad_sch": "e8d7f91b00cba21eb06124de119ea889a0ad3b1f14f0b897455d690819fbab5e",
+    "usb_pd.kicad_sch": "7221963d780f73cf220a17f0b21612f682addab3305475d03e78e444e4ad0b01"
+  },
+  "drc_sha256": "4f031f0daebd0e0256a2b2935762009b3becf3e0563a914092eaccc519d0cae1",
+  "erc_sha256": "73a78ed183b678b98e9505c71d53b434a09eaa96b63872790cff1a03061094f7",
+  "netlist_sha256": "3e3bf19f231225b9c6d81c69173e1c9a7d184b205e36ac8831f18846ebe6ef5e",
   "drc_violations": 0,
   "unconnected": 0,
   "erc_violations": 0

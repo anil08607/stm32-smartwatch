@@ -58,5 +58,8 @@ for net in ['HF_X1','HF_X2','LF_X1','LF_X2','RTC_OSCI','RTC_OSCO']:
 for net in ['NRF_DEC1','NRF_DEC2','NRF_DEC3','NRF_DEC4']:
  if stats[net]['length_mm']>5:errors.append(f'{net}: regulator decoupling route exceeds 5 mm')
 report={'board_sha256':hashlib.sha256(file.read_bytes()).hexdigest(),'component_count':len(positions),'source_land_positions_checked':checked_lands,'native_pad_net_manifest':actual,'positions':positions,'stats':stats,'rf_reference_corridor_candidates':plane_conflicts,'errors':errors}
+report['inputs'] = {path: hashlib.sha256(Path(path).read_bytes()).hexdigest() for path in (
+ 'routing/source.circuit.json', 'hardware/pin-net-manifest.json', 'hardware-contract.json', 'scripts/inspect-native.py'
+)}
 Path('routing/native-copper.json').write_text(json.dumps({'tracks':tracks,'vias':vias},indent=2)+'\n');Path('docs/checks/native-geometry.json').write_text(json.dumps(report,indent=2)+'\n');print(f'{len(tracks)} exact-width segments, {len(vias)} vias; {len(errors)} source/native or critical-route errors; {len(plane_conflicts)} RF reference-plane candidates')
 if errors:print('\n'.join(errors));sys.exit(1)

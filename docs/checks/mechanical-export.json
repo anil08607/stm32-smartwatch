@@ -8,6 +8,7 @@
     "mechanical/assembly-model.json": "9053d5c3ea98d853b23809be322483463097ef871aaf91bdfbf609c7e7fb5e4a",
     "mechanical/complete-assembly.glb": "da267a9587532e4feb866f695954f2823b2d3738239eab8bb38dd2aa6c96933d",
     "mechanical/exploded-assembly.glb": "4164cb218e98515614944e8cdf6240e724720d176eecedb9c0523fbeb0189a51",
-    "docs/checks/mechanical-clearance.json": "101e8f2120a23c5b0ff8951c25aaf8649b582ae0ca083ce423a443dc94033d23"
+    "docs/checks/mechanical-clearance.json": "101e8f2120a23c5b0ff8951c25aaf8649b582ae0ca083ce423a443dc94033d23",
+    "routing/reviewed.circuit.json": "21b9ea5f4eccce3791ebc535f48f3377109be9c7eba09dc31d87927d4eadfb61"
   }
 }

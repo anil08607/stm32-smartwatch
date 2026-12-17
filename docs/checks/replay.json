@@ -14,6 +14,6 @@
     "routing/native/router-base.kicad_pcb": "13f4caf9a9ce691005c3636f3d5b0b08082b8dfe9c3d152a38f825bdb914e2e8",
     "routing/native/router-base.kicad_pro": "2bc1f720cc8f0cec47c5865509529ee5cfa9823542318fe03defb70c2d477956",
     "routing/native/side-access-finishing.json": "75745d4d5b9563a3abd252ba1c01118f6e0cfc2b03bb3ce58f3afbb8978e6e51",
-    "scripts/check-replay.py": "8ad4960636d92bd10ebfa7fce272f92df51e1506c5ea3903cc07271e971becf2"
+    "scripts/check-replay.py": "3d6ccc745679454784420e88dc6ac6dd25602c6514b983d7ea276e0d8116c3ab"
   }
 }

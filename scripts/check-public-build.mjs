@@ -1,10 +1,11 @@
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
-import { readFileSync, writeFileSync } from "node:fs";
+import { readFileSync, statSync, writeFileSync } from "node:fs";
 import { createHash } from "node:crypto";
 const config = JSON.parse(readFileSync("tscircuit.config.json"));
 const copper = JSON.parse(readFileSync("routing/native-copper.json"));
 // Run the same CLI discovery path used by the hosted build, not only RootCircuit.
+const started = Date.now();
 const result = spawnSync("bunx", ["tsci", "build", "--disable-parts-engine"], {
 	encoding: "utf8",
 	maxBuffer: 16 * 1024 * 1024,
@@ -17,6 +18,7 @@ assert(
 );
 const entries = config.includeBoardFiles.map((file) => {
 	const path = `dist/${file.replace(/\.circuit\.tsx$/, "")}/circuit.json`;
+	assert(statSync(path).mtimeMs >= started, `${path}: stale CLI output`);
 	const bytes = readFileSync(path);
 	const c = JSON.parse(bytes);
 	assert.deepEqual(

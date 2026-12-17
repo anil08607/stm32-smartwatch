@@ -18,13 +18,20 @@ A 46 × 46 mm, four-layer Bluetooth smartwatch PCB with a Nordic nRF52810-QFAA, 
 
 ## Reproduce the checks
 
-Install Bun 1.3.14, then `bun install --frozen-lockfile`. Run `bun run verify` for formatting, type checks, a fresh editable-source build, strict saved-route binding, connectivity, routing, assembly, schematic-style checks, all four actual viewer entries and the hosted multi-file CLI build and a stale-geometry rejection test. `bun run check:native` runs the actual KiCad DRC and ERC (KiCad 10 required; set `KICAD_CLI` if it is not on PATH). `bun run check:stock` refreshes public exact-part JLCPCB inventory. `bun run check:order` is intentionally strict and fails while any qualification or purchasing gate is unresolved.
+Use Bun 1.3.14 and run `bun install --frozen-lockfile`. The lockfile pins tscircuit 0.0.3366 and @tscircuit/core 0.0.2536 for both local and hosted builds.
+
+1. Run `bun run verify` to check formatting and types, rebuild the circuit, validate routing, assembly and schematics, and exercise all four viewer entries. The viewer test also checks that a changed board rejects stale copper.
+2. Run `bun run check:native` with KiCad 10 for DRC, ERC and schematic netlist comparison. Set `KICAD_CLI` if needed. See [native routing](routing/README.md) for the KiCad Python geometry and replay checks.
+3. Run `bun run check:manifest` to compare the committed review files, board, circuit, inventory and readiness record against their hashes. CI runs this after checking the native evidence.
+4. Run `bun run check:stock` for fresh JLCPCB inventory and `bun run check:order` to assess purchasing and qualification. The order check writes a new readiness record and fails while any gate remains open. Regenerate the review package after refreshing these records.
 
 The hosted build uses `bun run build:site` and only the four public entrypoints. Its optional parts engine is off because footprints and exact MPNs are committed and audited separately; inventory is checked by `check:stock`. No DRC or warning-ignore flags are used. Connector pin-1 display annotations cannot invalidate routing; changes to pads, positions, nets or copper still do.
 
 Source/geometry edits invalidate the routed artifact and release evidence. Follow `routing/README.md`; never bypass the fingerprint or regenerate only the screenshots. Manufacturing outputs come from the reviewed native board, not from an unrouted viewer export.
 
 ## Hardware boundaries
+
+The J1 courtyard spans the inboard connector area up to the left board edge. Two silk marks identify the sides. The USB-C mouth projects into the enclosure opening, where the mechanical model accounts for plug access.
 
 The nRF52810 has 192 KiB flash and 24 KiB RAM. A 240 × 240 RGB565 framebuffer needs 115,200 bytes; firmware must use line/tile rendering. This revision has BLE, a no-touch LCD, motion sensing, RTC, buttons and haptics. It does not include Wi-Fi, a touch controller or an optical heart-rate sensor.
 

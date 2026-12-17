@@ -1,3 +1,4 @@
+import "./check-evidence.mjs";
 import { readFileSync, writeFileSync, readdirSync, statSync } from "node:fs";
 import { createHash } from "node:crypto";
 import assert from "node:assert/strict";

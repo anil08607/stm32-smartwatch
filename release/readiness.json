@@ -1,7 +1,7 @@
 {
   "status": "REVIEW_ONLY_NOT_ORDER_APPROVED",
-  "checked_at": "2026-10-15T14:14:45.109Z",
-  "source_sha256": "6bd69353cb6b99548c380c41445194d3cafcf25b0b2509e5b183be797ab2bd45",
+  "checked_at": "2026-12-17T01:57:15.132Z",
+  "source_sha256": "d02ca9b3bf8d2e629335c70a8a10e090b9cf6434f9b80b2d1fdf5fe8c55d6217",
   "stock_reserved": false,
   "holds": [
     "Fabricator stackup/50-ohm impedance confirmation and final-enclosure RF tuning/radio tests",

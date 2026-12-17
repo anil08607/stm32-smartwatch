@@ -1,5 +1,11 @@
 import { spawnSync } from "node:child_process";
-import { existsSync, readFileSync, writeFileSync, mkdirSync } from "node:fs";
+import {
+	existsSync,
+	readFileSync,
+	readdirSync,
+	writeFileSync,
+	mkdirSync,
+} from "node:fs";
 import { resolve } from "node:path";
 import { createHash } from "node:crypto";
 import assert from "node:assert/strict";
@@ -86,6 +92,12 @@ writeFileSync(
 			kicad_version: version,
 			board_sha256: sha(`${base}.kicad_pcb`),
 			project_sha256: sha(`${base}.kicad_pro`),
+			sheets: Object.fromEntries(
+				readdirSync("hardware")
+					.filter((file) => file.endsWith(".kicad_sch"))
+					.sort()
+					.map((file) => [file, sha(`hardware/${file}`)]),
+			),
 			drc_sha256: sha("docs/checks/native-drc.json"),
 			erc_sha256: sha("docs/checks/native-erc.json"),
 			netlist_sha256: sha("hardware/electrical-netlist.xml"),

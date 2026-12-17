@@ -17,6 +17,7 @@ jobs:
         run: |
           python3 scripts/check-netlist.py
           bun scripts/check-evidence.mjs
+          bun run check:manifest
       - name: Preserve generated circuit when verification fails
         if: failure()
         uses: actions/upload-artifact@v7.0.2

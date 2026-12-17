@@ -105,6 +105,7 @@ writeFileSync(
 					"mechanical/complete-assembly.glb",
 					"mechanical/exploded-assembly.glb",
 					"docs/checks/mechanical-clearance.json",
+					"routing/reviewed.circuit.json",
 				].map((f) => [f, hash(f)]),
 			),
 		},

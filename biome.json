@@ -5,6 +5,7 @@
 			"**",
 			"!.git",
 			"!.tscircuit",
+			"!.tscircuit-build-history",
 			"!dist",
 			"!node_modules",
 			"!__snapshots__",

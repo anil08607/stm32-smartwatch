@@ -9,7 +9,7 @@
       "pours": 8,
       "diagnostics": 0,
       "schematic_style_issues": 0,
-      "circuit_sha256": "3f36eabdeb3f7e8fb5b0902c7d4daa95d804a2b2b07449892f037c3df0352a95"
+      "circuit_sha256": "f08c61deddb4895a791eb9c9dfa6780f803f2d3c21618010fb58407ed4bbabc1"
     },
     {
       "entry": "index.circuit.tsx",
@@ -20,7 +20,7 @@
       "pours": 8,
       "diagnostics": 0,
       "schematic_style_issues": 0,
-      "circuit_sha256": "7f8b92c966a75e3dd639ed50727b998bf7e973f9cb86102a53a41508cc9acf99"
+      "circuit_sha256": "c10a4dce89453a2af0cafaf90bc1c521e90523e0f5e7bb25f3d2e1550e387f8b"
     },
     {
       "entry": "assembly.circuit.tsx",
@@ -31,7 +31,7 @@
       "pours": 8,
       "diagnostics": 0,
       "schematic_style_issues": 0,
-      "circuit_sha256": "7f8b92c966a75e3dd639ed50727b998bf7e973f9cb86102a53a41508cc9acf99"
+      "circuit_sha256": "c10a4dce89453a2af0cafaf90bc1c521e90523e0f5e7bb25f3d2e1550e387f8b"
     },
     {
       "entry": "assembly-exploded.circuit.tsx",
@@ -42,7 +42,7 @@
       "pours": 8,
       "diagnostics": 0,
       "schematic_style_issues": 0,
-      "circuit_sha256": "769760d2ac9fa760992083149cfe26ae447bb216204d0bda2a8196fe5fd96b41"
+      "circuit_sha256": "4abb3998a8f31d02bdc312119a17b902d6890e3d83b988cbc7bbbcecbd177473"
     }
   ],
   "stale_geometry_rejected": true

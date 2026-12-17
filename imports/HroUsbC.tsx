@@ -105,8 +105,19 @@ export const HroUsbC = (props: ChipProps<typeof usbCPins>) => (
 					))}
 				<hole pcbX={-2.89} pcbY={2.47} diameter={0.65} />
 				<hole pcbX={2.89} pcbY={2.47} diameter={0.65} />
-				<courtyardrect pcbY={-0.135} width={9.94} height={7.85} />
-				<silkscreenrect pcbX={0} pcbY={-0.135} width={8.94} height={7.35} />
+				{/* J1 sits 3.5 mm from the edge. Reserve the full inboard area
+				    through +3.79 mm. The projecting mouth occupies the case opening. */}
+				<courtyardrect pcbY={0.145} width={9.94} height={7.29} />
+				{[-1, 1].map((side) => (
+					<Fragment key={side}>
+						<silkscreenpath
+							route={[
+								{ x: side * 4.47, y: -3.25 },
+								{ x: side * 4.47, y: -2.4 },
+							]}
+						/>
+					</Fragment>
+				))}
 			</footprint>
 		}
 		cadModel={{

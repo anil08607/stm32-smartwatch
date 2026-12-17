@@ -4,7 +4,8 @@ import os,sys,json,subprocess,shutil,hashlib,collections
 import pcbnew as p,wx
 wx.Log.SetLogLevel(0);app=wx.App(False)
 out=Path('build/replayed');out.mkdir(parents=True,exist_ok=True)
-subprocess.run([sys.executable,'routing/finalize-native.py',str(out)],check=True)
+launch_args = ['-ApplePersistenceIgnoreState', 'YES'] if sys.platform == 'darwin' else []
+subprocess.run([sys.executable,'routing/finalize-native.py',str(out),*launch_args],check=True)
 shutil.copyfile('hardware/fp-lib-table',out/'fp-lib-table')
 cli=os.environ.get('KICAD_CLI','/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli')
 env={**os.environ,'FONTCONFIG_FILE':str(Path('build/fonts.conf').resolve())}

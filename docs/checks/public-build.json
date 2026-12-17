@@ -4,22 +4,22 @@
     {
       "file": "index.circuit.tsx",
       "mechanical_parts": 52,
-      "circuit_sha256": "b0621c2e96d4007fa3ac0d6f88e34aa5ed562e98713191675e21d906f06462e2"
+      "circuit_sha256": "63ab58db83f0669cb55748191b1c600d2eaccc8cef351b72ce48c3be8dbb2f4d"
     },
     {
       "file": "assembly.circuit.tsx",
       "mechanical_parts": 52,
-      "circuit_sha256": "4e74fcb600e82ae097adb64c14181b429ce607d00e2b25ce38bc8971ab6a88a1"
+      "circuit_sha256": "63ab58db83f0669cb55748191b1c600d2eaccc8cef351b72ce48c3be8dbb2f4d"
     },
     {
       "file": "assembly-exploded.circuit.tsx",
       "mechanical_parts": 52,
-      "circuit_sha256": "b00dfc8098e407da97208979a5b1e93b54ff7b48163be07972e3acda6752e1e9"
+      "circuit_sha256": "c46e8dadd7b9942f1b088554905ecd9b239003f3364dd899b0a641c47f1d1861"
     },
     {
       "file": "pcb.circuit.tsx",
       "mechanical_parts": 0,
-      "circuit_sha256": "d5c46cdea22c52d9963f3890bcb8fce975092df15f8f7462d2dd005340d9f5df"
+      "circuit_sha256": "2fecf3e16516747559a23e59503cc6adb85197e36b2fac15f6f87918581bcda1"
     }
   ],
   "diagnostics": 0

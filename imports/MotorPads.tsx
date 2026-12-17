@@ -11,6 +11,7 @@ export const MotorPads = (props: ChipProps<typeof motorPads>) => (
 		footprint={
 			<footprint insertionDirection="from_above">
 				<smtpad
+					noSolderPaste
 					portHints={["pin1"]}
 					pcbX={-1}
 					pcbY={0}
@@ -19,6 +20,7 @@ export const MotorPads = (props: ChipProps<typeof motorPads>) => (
 					shape="rect"
 				/>
 				<smtpad
+					noSolderPaste
 					portHints={["pin2"]}
 					pcbX={1}
 					pcbY={0}

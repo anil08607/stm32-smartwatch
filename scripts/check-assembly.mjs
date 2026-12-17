@@ -15,6 +15,30 @@ const sourceComponents = circuit.filter(
 const pcbComponents = circuit.filter(
 	(item) => item.type === "pcb_component" && !item.do_not_place,
 );
+const motor = circuit.find(
+	(item) => item.type === "source_component" && item.name === "M1",
+);
+const wirePads = circuit.find(
+	(item) =>
+		item.type === "pcb_component" &&
+		item.source_component_id === motor.source_component_id,
+);
+assert(wirePads?.do_not_place, "M1 must stay out of pick-and-place");
+const lands = circuit.filter(
+	(item) =>
+		item.type === "pcb_smtpad" &&
+		item.pcb_component_id === wirePads.pcb_component_id,
+);
+assert.equal(lands.length, 2);
+assert(
+	!circuit.some(
+		(item) =>
+			item.type === "pcb_solder_paste" &&
+			(item.pcb_component_id === wirePads.pcb_component_id ||
+				lands.some((land) => land.pcb_smtpad_id === item.pcb_smtpad_id)),
+	),
+	"Motor wire pads must have no paste",
+);
 assert.equal(
 	pcbComponents.length,
 	sourceComponents.length,

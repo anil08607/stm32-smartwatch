@@ -1810,5 +1810,11 @@
     }
   },
   "rf_reference_corridor_candidates": [],
-  "errors": []
+  "errors": [],
+  "inputs": {
+    "routing/source.circuit.json": "d02ca9b3bf8d2e629335c70a8a10e090b9cf6434f9b80b2d1fdf5fe8c55d6217",
+    "hardware/pin-net-manifest.json": "e439604be9a25a26d36b9847a4d4f131f6821035e8d8e43c5011dbc94d03e6cb",
+    "hardware-contract.json": "76c24c6a5ae7e51a1df9cd8544d2a184ec4e0579f467a3cc4ebf9c156b8853b6",
+    "scripts/inspect-native.py": "a00d1b30bde3b75fae834b0a0f09aa64ec104dc02326f7d519e3460efe25ee2b"
+  }
 }
